@@ -1,0 +1,7 @@
+{
+  "sets": [
+    {"name": "Warm-up", "distance_m": 400, "time_s": 400, "strokes_per_length": 21, "pool_m": 25},
+    {"name": "Technique", "distance_m": 200, "time_s": 210, "strokes_per_length": 18, "pool_m": 25},
+    {"name": "Fast 100s", "distance_m": 100, "time_s": 82, "strokes_per_length": 20, "pool_m": 25}
+  ]
+}
